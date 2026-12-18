@@ -1,0 +1,12 @@
+Cofactors and sparse digits in the converse of Wolstenholme's theorem
+Mathias Lin research project, 18 December 2026. AI-assisted research draft.
+
+This distribution includes portions of Tyler B. Hughes's
+WolstenholmeConversePrimePowers project, copyright (c) 2026 Tyler B. Hughes.
+Upstream source and notices are retained under the Apache License, Version 2.0.
+The license text is in LICENSE. The relevant revisions and the modification to
+External.lean are described in PROVENANCE.md and Extension/Hughes.lean.
+
+The draft and extension have not been endorsed or reviewed by Hughes.
+The upstream license and any explicit file notices apply to those materials.
+This notice makes no additional licensing grant for the entire collection.
