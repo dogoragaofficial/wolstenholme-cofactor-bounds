@@ -1,0 +1,157 @@
+{
+  "cofactors": {
+    "C1_survivors": [
+      [
+        29,
+        937
+      ]
+    ],
+    "even": 206,
+    "intermediate": 62,
+    "intermediate_squares": [
+      [
+        104,
+        17
+      ],
+      [
+        107,
+        7
+      ],
+      [
+        113,
+        7
+      ],
+      [
+        137,
+        17
+      ]
+    ],
+    "large_candidates": 384,
+    "odd_Lucas_rejections": 176,
+    "odd_cofactors_coprime_to_3": 46,
+    "radical_survivors": [
+      [
+        9,
+        37
+      ],
+      [
+        29,
+        937
+      ]
+    ]
+  },
+  "full_mixed_search_to_2e13_repeated": false,
+  "nine_listed_mixed_cases_only": {
+    "333": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        9,
+        7
+      ]
+    },
+    "27173": {
+      "C1": true,
+      "C2_failing_modulus_and_residue": [
+        841,
+        117
+      ]
+    },
+    "30899": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        2809,
+        1591
+      ]
+    },
+    "61479": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        243,
+        175
+      ]
+    },
+    "115625": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        3125,
+        2166
+      ]
+    },
+    "708831": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        243,
+        34
+      ]
+    },
+    "2001341": {
+      "C1": true,
+      "C2_failing_modulus_and_residue": [
+        619369,
+        502894
+      ]
+    },
+    "2126493": {
+      "C1": false,
+      "failing_modulus_and_residue": [
+        729,
+        520
+      ]
+    },
+    "16024189487": {
+      "C1": true,
+      "C2_failing_modulus_and_residue": [
+        4794039121,
+        3865890327
+      ]
+    }
+  },
+  "odd_prime_powers": {
+    "1000000000000": {
+      "C1": 79724,
+      "odd_prime_powers": 80032,
+      "pi_floor_cuberoot": 1229,
+      "pi_floor_sqrt": 78498
+    },
+    "20000000000000": {
+      "C1": 317086,
+      "odd_prime_powers": 317613,
+      "pi_floor_cuberoot": 2976,
+      "pi_floor_sqrt": 314113
+    }
+  },
+  "p5": {
+    "16843": {
+      "digit": 3323,
+      "w_mod_p5": 267428775549681894924
+    },
+    "2124679": {
+      "digit": 1624374,
+      "w_mod_p5": 33102388482153131789208640376695
+    }
+  },
+  "rejected_mutations": 9,
+  "small_scan": {
+    "C1": 77,
+    "C1_mixed": [
+      27173
+    ],
+    "C2": 0,
+    "C3": 0,
+    "limit": 100000,
+    "mixed_radical_hits": [
+      333,
+      27173,
+      30899,
+      61479
+    ],
+    "odd_composite_radical_hits": 97
+  },
+  "table": {
+    "certificates": 647,
+    "depth": 7,
+    "factorizations": 139,
+    "longest_prime_digits": 72,
+    "prime_power_terms": 508
+  }
+}

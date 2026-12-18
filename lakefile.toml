@@ -1,0 +1,22 @@
+name = "WolstenholmeConversePrimePowers"
+version = "0.2.0"
+defaultTargets = ["Extension", "Collision"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "WolstenholmeConversePrimePowers"
+globs = ["WolstenholmeConversePrimePowers.+"]
+
+[[lean_lib]]
+name = "Extension"
+
+[[lean_lib]]
+name = "Collision"

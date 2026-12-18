@@ -1,0 +1,5 @@
+Reading saved data. Use --replay EXE for a full recomputation.
+Exact prime cutoff 4472135 primes from 5 314111 interval rows 314109 summands 56305847108
+Direct small comparisons 315 plus 5 and 7. Independent inverse-cube sums 41
+Wolstenholme primes in range [16843, 2124679] squares [283686649, 4514260853041]
+SHA256 (canonical CSV) f8627f2d5e86a70da0b2059f3fa3276f8c35b67e2c011ca7f97f401cec6e9a87

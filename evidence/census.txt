@@ -1,0 +1,44 @@
+Mixed-integer search and combined census. Exact computation outside Lean.
+
+PASS 3192 work units, 227646 least-prime strata, 53 independent digit counts
+{
+  "N": 20000000000000,
+  "complete": true,
+  "units": 3192,
+  "mixed": [
+    333,
+    27173,
+    30899,
+    61479,
+    115625,
+    708831,
+    2001341,
+    2126493,
+    16024189487
+  ],
+  "lower_limit": 1000000000000,
+  "lower_mixed": [
+    333,
+    27173,
+    30899,
+    61479,
+    115625,
+    708831,
+    2001341,
+    2126493,
+    16024189487
+  ],
+  "totals": {
+    "matches": 2745961821,
+    "digit_scan": 154957528447,
+    "factor_trials": 8291484184921,
+    "extra_tests": 841845791,
+    "product_length": 1390589044449
+  },
+  "raw_sha256": "8773ac75c76343f3256989cfe87eea23722176e2342a1c5e61e24ad8dfde3c6d"
+}
+Archive SHA256 df12d5f8f72bc4a8692698f3eb9dd0f84f1dc08091a81e6facdf87b0bb1092b9
+
+Exact mixed survivors at 20000000000000 [333, 27173, 30899, 61479, 115625, 708831, 2001341, 2126493, 16024189487]
+N 1000000000000 prefilter 80041 C1 79727 mixed C1 [27173, 2001341, 16024189487] C2 [283686649] C3 none
+N 20000000000000 prefilter 317622 C1 317089 mixed C1 [27173, 2001341, 16024189487] C2 [283686649, 4514260853041] C3 none

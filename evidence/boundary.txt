@@ -1,0 +1,1 @@
+Other checks passed. Direct small witnesses 47, factorial large witnesses 193, six dual carries at 141, 243 exception, three precision failures.

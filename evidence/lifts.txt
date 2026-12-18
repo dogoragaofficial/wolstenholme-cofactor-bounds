@@ -1,0 +1,4 @@
+Ternary formulas and both thresholds verified on 4372 shifted words.
+Improved digit budget verified on 7131 terminal words in 33 parameter sets.
+Two blocks at 82 give 13 modulo 27 versus 4 without the shift.
+Two blocks at 3126 give 504 modulo 625 versus 4 without the shift.

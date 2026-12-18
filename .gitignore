@@ -1,0 +1,14 @@
+.lake/
+__pycache__/
+*.pyc
+*.olean
+*.olean.*
+*.ilean
+*.obj
+*.exe
+/prime_scan
+/mixed
+/test_mixed_arithmetic
+/run/
+/new-audit.txt
+/scratch/

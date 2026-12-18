@@ -1,0 +1,12 @@
+Exhaustive odd prefilter to 10000000: 4335421 composites, 533 prime powers, mixed=(333, 27173, 30899, 61479, 115625, 708831, 2001341, 2126493)
+  small composite C1=492, C2=0, C3=0
+At higher limits the nine reported mixed rows are INPUT, not a completeness proof.
+C2/C3 for prime powers use Booker et al. and the two checked fifth-power residues.
+N=1000000000000 odd prime powers=80032 C1 powers=79724 bases with p>=5 and p^4<=N tested=166
+  powers by exponent={2: 78497, 3: 1228, 4: 167, 5: 53, 6: 24, 7: 14, 8: 10, 9: 7, 10: 5, 11: 4, 12: 3, 13: 3, 14: 3, 15: 2, 16: 2, 17: 2, 18: 1, 19: 1, 20: 1, 21: 1, 22: 1, 23: 1, 24: 1, 25: 1}
+  power row SHA256=3a086698ce93d7d89a8e151ded90ef0313100f5da771b665d0bebd0c533dbd0b
+  reconstructed prefilter=80041 C1=79727 C2=(283686649,) C3=none
+N=20000000000000 odd prime powers=317613 C1 powers=317086 bases with p>=5 and p^4<=N tested=317
+  powers by exponent={2: 314112, 3: 2975, 4: 318, 5: 87, 6: 37, 7: 21, 8: 13, 9: 9, 10: 7, 11: 5, 12: 4, 13: 3, 14: 3, 15: 3, 16: 2, 17: 2, 18: 2, 19: 2, 20: 1, 21: 1, 22: 1, 23: 1, 24: 1, 25: 1, 26: 1, 27: 1}
+  power row SHA256=3c9fe8ed1a81fe8f56f7b29314331d45cc4ada025fbbe24d5e07d79b8dce304e
+  reconstructed prefilter=317622 C1=317089 C2=(283686649, 4514260853041) C3=none

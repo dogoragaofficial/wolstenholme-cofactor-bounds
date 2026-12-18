@@ -1,0 +1,185 @@
+'WolstenholmeConversePrimePowers.cofactor_le_140' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.familyT2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.lemmaA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.lemmaA_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.prefilter_exhaustiveness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.w_16843_modEq_one_pow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.not_w_16843_modEq_one_pow_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.cofactor_le_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.cofactor_le_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.cofactor_le_226' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.cofactor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.cofactor141_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.smallPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.smallTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.row_eliminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.fourthDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.no701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.no737' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.no1093' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.reversed_27173' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.reversed_2001341' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.radical_243' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.sparse_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.sparse_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.ternary_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_gap_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_two_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.passesC_two_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.passesC_digits_one_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.not_passesC_five_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.not_passesC_five_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_endpoint_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.endpoint_dvd_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.not_passesC_endpoint_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.not_passesC_endpoint_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.w_mod_nine_iff_digits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.not_passesC_of_ternary_count_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.sparse_ternary_full_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.sparse_ternary_last_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.sparse_ternary_exact_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.unbounded_ternary_targets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.unbounded_ternary_last_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_append_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_unshifted_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_shift_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.centralBinom_append_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.shift_square_orders' depends on axioms: [propext]
+'WolstenholmeConversePrimePowers.Extension.shift_ternary_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.shift_quinary_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Audit141.certs_ok' depends on axioms: [propext]
+'WolstenholmeConversePrimePowers.Extension.Audit141.product_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Audit141.factors_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Core.certified' depends on axioms: [propext]
+'WolstenholmeConversePrimePowers.Extension.Core.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Core.keys' does not depend on any axioms
+'WolstenholmeConversePrimePowers.Extension.Core.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Extra.certified' depends on axioms: [propext]
+'WolstenholmeConversePrimePowers.Extension.Extra.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Extra.keys' does not depend on any axioms
+'WolstenholmeConversePrimePowers.Extension.Extra.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.exclude_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.exclude_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.exclude_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.pair_bounds_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.free_pair_bounds_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.pair_unbounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.cubic_word_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.cubic_unbounded_word_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.cubic_spectrum_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.cubic_unbounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.ternary_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.odd_admissible_range_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.odd_cubic_spectrum_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Ones.odd_cubic_unbounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.word_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Local.last_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.correct_digit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.append_interaction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.fixed_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.word_of_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.Word.value' depends on axioms: [propext, Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.seeded_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.initial_cube' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WolstenholmeConversePrimePowers.Extension.Weight.improved' depends on axioms: [propext, Classical.choice, Quot.sound]

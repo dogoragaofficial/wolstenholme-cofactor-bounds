@@ -1,0 +1,3 @@
+import Collision
+#print axioms WolstenholmeConversePrimePowers.Extension.shift_collision
+#print axioms WolstenholmeConversePrimePowers.Extension.no_uniform_shift

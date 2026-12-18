@@ -1,0 +1,73 @@
+Fresh Lean builds · 18 December 2026
+Each build used a new directory for project objects. The three common imported modules were built twice.
+
+Local source SHA-256 9ce64ea98476f172b15af50ee61435af2bf552bfcf1dc3d59faedfdbd6f1fc43
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checked 9 package revisions, including mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.
+FRESH BUILD  52 local modules, including Audit.
+OK  WolstenholmeConversePrimePowers.Defs (8.7 s)
+OK  WolstenholmeConversePrimePowers.Basic (17.2 s)
+OK  WolstenholmeConversePrimePowers.Jacobsthal (18.7 s)
+OK  WolstenholmeConversePrimePowers.PrimePowers (18.5 s)
+OK  WolstenholmeConversePrimePowers.Families (17.2 s)
+OK  WolstenholmeConversePrimePowers.Witnesses (19.2 s)
+OK  WolstenholmeConversePrimePowers.Kernel (15.9 s)
+OK  WolstenholmeConversePrimePowers.SmallPrimeFamilies (204.7 s)
+OK  WolstenholmeConversePrimePowers.Pocklington (78.7 s)
+OK  WolstenholmeConversePrimePowers.T2Data (17.9 s)
+OK  WolstenholmeConversePrimePowers.T2Cert (174.2 s)
+OK  Extension.Hughes (47.3 s)
+OK  Extension.Small (31.9 s)
+OK  Extension.Large (16.3 s)
+OK  Extension.Core (52.3 s)
+OK  Extension.Results (16.0 s)
+OK  Extension.Extra (28.8 s)
+OK  Extension.Beyond (14.5 s)
+OK  Extension.Ones (17.5 s)
+OK  Extension.Obstruction (16.7 s)
+OK  Extension.Small141 (19.6 s)
+OK  Extension.SmallAudit (21.0 s)
+OK  Extension.StructuralTernary (18.0 s)
+OK  Extension.Controls (16.6 s)
+OK  Extension.Principal (15.6 s)
+OK  Extension.StructuralBlocks (17.4 s)
+OK  Extension.StructuralGap (16.6 s)
+OK  Extension.StructuralLift (17.7 s)
+OK  Extension.Generator (14.7 s)
+OK  Extension.Weight (16.5 s)
+OK  Extension.Correction (15.2 s)
+OK  Extension.WeightLift (15.5 s)
+OK  Extension.Interaction (17.5 s)
+OK  Extension.WeightFinal (16.9 s)
+OK  Extension.Seed (13.8 s)
+OK  Extension.WordBridge (14.2 s)
+OK  Extension.PairBounds (17.6 s)
+OK  Extension.Spectrum (17.2 s)
+OK  Extension.SpectrumFinal (16.5 s)
+OK  Extension.Triple (9.6 s)
+OK  Extension.TernaryFormula (17.4 s)
+OK  Extension.TernarySpectrum (17.0 s)
+OK  Extension.Improved (15.0 s)
+OK  Extension.Words (16.7 s)
+OK  Extension.Local (15.6 s)
+OK  Extension.Shift (18.3 s)
+OK  Extension.StructuralEndpoint (19.1 s)
+OK  Extension.Structural (15.1 s)
+OK  WolstenholmeConversePrimePowers.Prefilter (16.1 s)
+OK  WolstenholmeConversePrimePowers.PrimeCert (21.8 s)
+OK  Extension (14.7 s)
+OK  Audit (66.1 s)
+PASS  All 93 requested declarations use only standard axioms.
+exit 0
+
+Local source SHA-256 d8a1387b8a4d2bc8e71b260aa90787b1d6dc958c38d550939ab5ffa427bcde16
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checked 9 package revisions, including mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.
+FRESH BUILD  5 local modules, including Audit.
+OK  WolstenholmeConversePrimePowers.Defs (13.8 s)
+OK  WolstenholmeConversePrimePowers.Basic (30.9 s)
+OK  WolstenholmeConversePrimePowers.Kernel (24.3 s)
+OK  Collision (24.8 s)
+OK  CollisionAudit (25.5 s)
+PASS  All 2 requested declarations use only standard axioms.
+exit 0

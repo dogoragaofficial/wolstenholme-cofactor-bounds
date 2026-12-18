@@ -1,0 +1,95 @@
+{
+  "gap_truncation_tests": 3822,
+  "precision_cases": 48,
+  "stage_choice_words": 2130,
+  "max_gaps": 46,
+  "direct_words": 29524,
+  "prime_weight_tests": 329,
+  "short_word_factorial_tests": 1280,
+  "boundary_factorial_tests": 222,
+  "boundaries": {
+    "5": [
+      {
+        "s": 6,
+        "lift_count": 23,
+        "infinite_lift_count": 19,
+        "finite_multiplicities": [
+          [
+            2,
+            4
+          ],
+          [
+            87,
+            3
+          ],
+          [
+            92,
+            5
+          ],
+          [
+            97,
+            2
+          ]
+        ]
+      },
+      {
+        "s": 7,
+        "lift_count": 25,
+        "infinite_lift_count": 24,
+        "finite_multiplicities": [
+          [
+            44,
+            3
+          ]
+        ]
+      },
+      {
+        "s": 8,
+        "lift_count": 25,
+        "infinite_lift_count": 25,
+        "finite_multiplicities": []
+      }
+    ],
+    "7": [
+      {
+        "s": 9,
+        "lift_count": 47,
+        "infinite_lift_count": 45,
+        "finite_multiplicities": [
+          [
+            81,
+            3
+          ],
+          [
+            249,
+            4
+          ]
+        ]
+      },
+      {
+        "s": 10,
+        "lift_count": 49,
+        "infinite_lift_count": 48,
+        "finite_multiplicities": [
+          [
+            211,
+            4
+          ]
+        ]
+      },
+      {
+        "s": 11,
+        "lift_count": 49,
+        "infinite_lift_count": 49,
+        "finite_multiplicities": []
+      },
+      {
+        "s": 12,
+        "lift_count": 49,
+        "infinite_lift_count": 49,
+        "finite_multiplicities": []
+      }
+    ]
+  },
+  "controls": "passed"
+}

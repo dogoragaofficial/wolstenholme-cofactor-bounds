@@ -1,0 +1,3 @@
+Small-prime cases through 250: 47 including 1 squares
+{"interval": [141, 210], "excluded_odd_rows": [], "rows": 35, "certificates": 406, "max_digits": 114, "max_depth": 10, "large_candidates": 133, "carries": 130, "nonzero_mismatches": 3, "bad_tables_rejected": 7}
+{"interval": [211, 250], "excluded_odd_rows": [227, 231, 235, 237, 243, 245, 249], "rows": 13, "certificates": 165, "max_digits": 131, "max_depth": 8, "large_candidates": 60, "carries": 55, "nonzero_mismatches": 5, "bad_tables_rejected": 7}
